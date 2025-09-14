@@ -10,6 +10,8 @@ would be very convenient for some.
 In [my own Neovim config](https://github.com/DrKJeff16/Jnvim/blob/main/lua/plugin/project.lua#L72) I have the following keymaps:
 
 ```lua
+local Project = require('project')
+
 vim.keymap.set(
     'n',
     '<leader>ph',
