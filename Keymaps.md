@@ -1,11 +1,9 @@
-# Keymaps
-
 With so many User Commands and extra stuff I think having keymaps to call them
 would be very convenient for some.
 
 ---
 
-## My Own
+## My Own Examples
 
 In [my own Neovim config](https://github.com/DrKJeff16/Jnvim/blob/main/lua/plugin/project.lua#L72) I have the following keymaps:
 
