@@ -28,3 +28,9 @@ vim.keymap.set('n', '<leader>pC', vim.cmd.ProjectConfig, { desc = 'Print Project
 vim.keymap.set('n', '<leader>pr', vim.cmd.ProjectRecents, { desc = 'Print Recent Projects', ...})
 vim.keymap.set('n','<leader>pf', Project.run_fzf_lua, { desc = 'Run Fzf-Lua', ... })
 ```
+
+<div align="center">
+
+[**Go Back Index**](https://github.com/DrKJeff16/project.nvim/wiki) | [**Go To Next Entry**](https://github.com/DrKJeff16/project.nvim/wiki/Migrating-From-The-Original)
+
+</div>
