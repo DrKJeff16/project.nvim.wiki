@@ -54,6 +54,8 @@ You have easier migration alternatives:
 }
 ```
 
+</details>
+
 <div align="center">
 
 [**Previous Entry**](https://github.com/DrKJeff16/project.nvim/wiki/Keymaps) | [**Index**](https://github.com/DrKJeff16/project.nvim/wiki) | ~**Next Entry**~
