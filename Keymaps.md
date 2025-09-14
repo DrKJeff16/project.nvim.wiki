@@ -1,0 +1,28 @@
+# Keymaps
+
+With so many User Commands and extra stuff I think having keymaps to call them
+would be very convenient for some.
+
+---
+
+## My Own
+
+In [my own Neovim config](https://github.com/DrKJeff16/Jnvim/blob/main/lua/plugin/project.lua#L72) I have the following keymaps:
+
+```lua
+vim.keymap.set(
+    'n',
+    '<leader>ph',
+    function()
+        vim.cmd.checkhealth('project')
+    end,
+    {
+        desc = 'Attempt to run `:checkhealth project`',
+        noremap = true,
+        silent = true,
+    }
+)
+vim.keymap.set('n', '<leader>pC', vim.cmd.ProjectConfig, { desc = 'Print Project Config', ... })
+vim.keymap.set('n', '<leader>pr', vim.cmd.ProjectRecents, { desc = 'Print Recent Projects', ...})
+vim.keymap.set('n','<leader>pf', Project.run_fzf_lua, { desc = 'Run Fzf-Lua', ... })
+```
