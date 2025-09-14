@@ -31,6 +31,6 @@ vim.keymap.set('n','<leader>pf', Project.run_fzf_lua, { desc = 'Run Fzf-Lua', ..
 
 <div align="center">
 
-[**Go Back Index**](https://github.com/DrKJeff16/project.nvim/wiki) | [**Go To Next Entry**](https://github.com/DrKJeff16/project.nvim/wiki/Migrating-From-The-Original)
+~**Previous Entry**~ | [**Index**](https://github.com/DrKJeff16/project.nvim/wiki) | [**Next Entry**](https://github.com/DrKJeff16/project.nvim/wiki/Migrating-From-The-Original)
 
 </div>
