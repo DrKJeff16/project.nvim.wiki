@@ -1,5 +1,3 @@
-# Migrating From The Original
-
 This very simple guide should be of use if you're migrating from the OG `project.nvim`.
 
 ## Relevant Changes
