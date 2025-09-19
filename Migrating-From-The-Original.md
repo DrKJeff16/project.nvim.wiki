@@ -56,6 +56,6 @@ You have easier migration alternatives:
 
 <div align="center">
 
-[**<== Previous Entry**](https://github.com/DrKJeff16/project.nvim/wiki/Keymaps) | [**Index**](https://github.com/DrKJeff16/project.nvim/wiki) | ~**Next Entry ==>**~
+[**<== Previous Entry**](https://github.com/DrKJeff16/project.nvim/wiki/Keymaps) | [**Index**](https://github.com/DrKJeff16/project.nvim/wiki) | [**Next Entry ==>**](https://github.com/DrKJeff16/project.nvim/wiki/Tips-And-Tricks)
 
 </div>
