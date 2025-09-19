@@ -1,6 +1,7 @@
 Welcome to the `project.nvim` wiki!
 
-This will be extended slowly. I'll appreciate your patience.
+> [!IMPORTANT]
+> This wiki is currently a WIP, but I've posted some tips and tricks you might benefit from.
 
 ---
 
