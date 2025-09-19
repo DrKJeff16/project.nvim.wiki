@@ -9,3 +9,4 @@ Welcome to the `project.nvim` wiki!
 
 1. [Keymaps](https://github.com/DrKJeff16/project.nvim/wiki/Keymaps)
 2. [Migrating From The Original](https://github.com/DrKJeff16/project.nvim/wiki/Migrating-From-The-Original)
+3. [Tips And Tricks](https://github.com/DrKJeff16/project.nvim/wiki/Tips-And-Tricks)
