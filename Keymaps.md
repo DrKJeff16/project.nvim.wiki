@@ -29,6 +29,6 @@ vim.keymap.set('n','<leader>pf', Project.run_fzf_lua, { desc = 'Run Fzf-Lua', ..
 
 <div align="center">
 
-~**<== Previous Entry**~ | [**Index**](https://github.com/DrKJeff16/project.nvim/wiki) | [**Next Entry ==>**](https://github.com/DrKJeff16/project.nvim/wiki/Migrating-From-The-Original)
+[**<== Previous Entry**](https://github.com/DrKJeff16/project.nvim/wiki/Breaking-Changes) | [**Index**](https://github.com/DrKJeff16/project.nvim/wiki) | [**Next Entry ==>**](https://github.com/DrKJeff16/project.nvim/wiki/Migrating-From-The-Original)
 
 </div>
