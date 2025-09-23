@@ -7,12 +7,10 @@ This very simple guide should be of use if you're migrating from the OG `project
 
 ## lazy.nvim
 
-The process should be simple, really. In your setup, just modify your `require('project_nvim')` statements accordingly.
-
-Let's say you use `lazy.nvim`:
+### Old Plugin
 
 ```lua
---- ORIGINAL PLUGIN
+-- ORIGINAL PLUGIN
 {
   'ahkmedhalf/project.nvim',
   -- ...
@@ -22,7 +20,9 @@ Let's say you use `lazy.nvim`:
 }
 ```
 
-You have easier migration alternatives:
+> [!TIP]
+> The process should be simple, really.
+> In your setup, just modify your `require('project_nvim')` statements accordingly.
 
 ### Using `config`
 
