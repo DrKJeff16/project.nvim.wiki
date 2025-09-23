@@ -24,8 +24,7 @@ Let's say you use `lazy.nvim`:
 
 You have easier migration alternatives:
 
-<details>
-<summary><ins>Keep using</ins> <code>config</code></summary>
+### Using `config`
 
 ```lua
 {
@@ -37,10 +36,7 @@ You have easier migration alternatives:
 }
 ```
 
-</details>
-
-<details>
-<summary><b><ins>RECOMMENDED</b>: Use</ins> <code>opts</code> <ins>instead</ins></summary>
+### Using `opts`
 
 ```lua
 {
@@ -51,8 +47,6 @@ You have easier migration alternatives:
   },
 }
 ```
-
-</details>
 
 <div align="center">
 
