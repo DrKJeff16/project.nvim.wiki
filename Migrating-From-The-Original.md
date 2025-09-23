@@ -7,7 +7,9 @@ This very simple guide should be of use if you're migrating from the OG `project
 
 ## lazy.nvim
 
-### Old Plugin
+> [!TIP]
+> The process should be simple, really.
+> In your setup, just modify your `require('project_nvim')` statements accordingly.
 
 ```lua
 -- ORIGINAL PLUGIN
@@ -18,27 +20,8 @@ This very simple guide should be of use if you're migrating from the OG `project
     require('project_nvim').setup(...)
   end,
 }
-```
 
-> [!TIP]
-> The process should be simple, really.
-> In your setup, just modify your `require('project_nvim')` statements accordingly.
-
-### Using `config`
-
-```lua
-{
-  'DrKJeff16/project.nvim',
-  -- ...
-  config = function()
-    require('project').setup(...)
-  end,
-}
-```
-
-### Using `opts`
-
-```lua
+-- THIS PLUGIN
 {
   'DrKJeff16/project.nvim',
   -- ...
@@ -47,6 +30,20 @@ This very simple guide should be of use if you're migrating from the OG `project
   },
 }
 ```
+
+> [!TIP]
+> If you'd rather stick to using the `config` field:
+>
+> ```lua
+> {
+>   'DrKJeff16/project.nvim',
+>   config = function()
+>     require('project').setup(...)
+>   end,
+> }
+> ```
+
+---
 
 <div align="center">
 
