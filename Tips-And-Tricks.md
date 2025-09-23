@@ -33,6 +33,8 @@ Usage:
 > [!NOTE]
 > You don't have to name it `Redir` necessarily. I just use that name myself.
 
+---
+
 <div align="center">
 
 [**<== Previous Entry**](https://github.com/DrKJeff16/project.nvim/wiki/Migrating-From-The-Original) | [**Index**](https://github.com/DrKJeff16/project.nvim/wiki) | ~**Next Entry ==>**~
