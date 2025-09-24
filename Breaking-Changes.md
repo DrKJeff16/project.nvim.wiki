@@ -13,7 +13,7 @@
     },
   })
   ```
-- **(2025/09/24)**: https://github.com/DrKJeff16/project.nvim/commit/a5c09047d7068d504dc200d1ece73f93da7e8b48 `:ProjectRecents` has been dropped.
+- **(2025/09/24)**: [`a5c0904`](https://github.com/DrKJeff16/project.nvim/commit/a5c09047d7068d504dc200d1ece73f93da7e8b48) `:ProjectRecents` has been dropped.
   For some God forsaken reason using `:ProjectRecents` would
   somehow loop the program, freezing Neovim entirely.
   I tried looking through all sorts of logs to no avail.
