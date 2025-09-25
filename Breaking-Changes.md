@@ -2,7 +2,7 @@
 
 The `:ProjectDelete` command has been reworked. If no args are given to the user command, the following popup will appear:
 
-<img width="1490" height="765" alt="image" src="https://github.com/user-attachments/assets/5f2a1310-3cd4-4474-9b70-8f9f241dd90d" />
+![Popup](https://github.com/user-attachments/assets/5f2a1310-3cd4-4474-9b70-8f9f241dd90d)
 
 Otherwise, it's all the same.
 
