@@ -20,7 +20,7 @@ It was only the User Command itself, by the way. None of the underlying componen
 _I'm bewildered, to say the least._
 
 _Since this is a SERIOUS issue, I had no other choice but to delete that user command_.
-**Either way, recent projects still show at wher running `:checkhealth project`**.
+**Either way, recent projects will still show up when running `:checkhealth project`**.
 
 ---
 
