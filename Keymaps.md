@@ -5,7 +5,7 @@ would be very convenient for some.
 
 ## My Own Examples
 
-In [my own Neovim config](https://github.com/DrKJeff16/Jnvim/blob/main/lua/plugin/project.lua#L72) I have the following keymaps:
+In [my own Neovim config](https://github.com/DrKJeff16/nvim/blob/main/lua/plugin/project.lua#L38-L52) I have the following keymaps:
 
 ```lua
 local Project = require('project')
