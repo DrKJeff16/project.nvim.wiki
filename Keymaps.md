@@ -22,9 +22,9 @@ vim.keymap.set(
         silent = true,
     }
 )
-vim.keymap.set('n', '<leader>pC', vim.cmd.ProjectConfig, { desc = 'Print Project Config', ... })
-vim.keymap.set('n', '<leader>pr', vim.cmd.ProjectRecents, { desc = 'Print Recent Projects', ...})
-vim.keymap.set('n','<leader>pf', Project.run_fzf_lua, { desc = 'Run Fzf-Lua', ... })
+vim.keymap.set('n', '<leader>pC', ':Project config<CR>', { desc = 'Print Project Config', ... })
+vim.keymap.set('n', '<leader>pr', ':Project recents<CR>', { desc = 'Print Recent Projects', ...})
+vim.keymap.set('n','<leader>pf', ':Project fzf-lua<CR>', { desc = 'Run Fzf-Lua', ... })
 ```
 
 ---
