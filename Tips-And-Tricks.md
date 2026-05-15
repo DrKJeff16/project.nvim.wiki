@@ -8,12 +8,7 @@ To use it just paste this in your Neovim config:
 
 ```lua
 vim.api.nvim_create_user_command("Redir", function(ctx)
-    local lines = vim.split(
-        vim.api.nvim_exec2(ctx.args, { output = true })['output'],
-        string.char(10), -- `'\n'`
-        { plain = true }
-    )
-
+    local lines = vim.split(vim.api.nvim_exec2(ctx.args, { output = true })['output'], '\n', { plain = true })
     local buf = vim.api.nvim_create_buf(true, true)
 
     vim.api.nvim_open_win(buf, true, { vertical = false })
