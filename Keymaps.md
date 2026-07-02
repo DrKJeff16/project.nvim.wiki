@@ -10,21 +10,29 @@ In [my own Neovim config](https://github.com/DrKJeff16/nvim/blob/main/lua/plugin
 ```lua
 local Project = require('project')
 
-vim.keymap.set(
-    'n',
-    '<leader>ph',
-    function()
+---@param maps table<'n'|'i'|'v'|'V'|'t'|'o'|'x', table<string, { [1]: string|function, [2]: vim.keymap.set.Opts }>>
+local function map(maps)
+  for mode, mapping in pairs(maps) do
+    for lhs, spec in pairs(mapping) do
+      vim.keymap.set(mode, lhs, spec[1], spec[2])
+    end
+  end
+end
+
+
+map({
+  n = {
+    ['<leader>ph'] = {
+      function()
         vim.cmd.checkhealth('project')
-    end,
-    {
-        desc = 'Attempt to run `:checkhealth project`',
-        noremap = true,
-        silent = true,
-    }
-)
-vim.keymap.set('n', '<leader>pC', ':Project config<CR>', { desc = 'Print Project Config', ... })
-vim.keymap.set('n', '<leader>pr', ':Project recents<CR>', { desc = 'Print Recent Projects', ...})
-vim.keymap.set('n', '<leader>pf', ':Project fzf-lua<CR>', { desc = 'Run Fzf-Lua', ... })
+      end,
+      { desc = 'Attempt to run `:checkhealth project`' },
+    },
+    ['<leader>pC'] = { ':Project config<CR>', { desc = 'Print Project Config', ... } },
+    ['<leader>pr'] = { ':Project recents<CR>', { desc = 'Print Recent Projects', ...} },
+    ['<leader>pf'] = { ':Project fzf-lua<CR>', { desc = 'Run Fzf-Lua', ... } },
+  },
+})
 ```
 
 ---
