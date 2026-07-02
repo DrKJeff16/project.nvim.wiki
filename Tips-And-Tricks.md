@@ -32,6 +32,6 @@ Usage:
 
 <div align="center">
 
-[**<== Previous Entry**](https://github.com/DrKJeff16/project.nvim/wiki/Migrating-From-The-Original) | [**Index**](https://github.com/DrKJeff16/project.nvim/wiki) | ~**Next Entry ==>**~
+[**<== Previous Entry**](https://github.com/DrKJeff16/project.nvim/wiki/Migrating-From-The-Original) | [**Index**](https://github.com/DrKJeff16/project.nvim/wiki) | ~~**Next Entry ==>**~~
 
 </div>
