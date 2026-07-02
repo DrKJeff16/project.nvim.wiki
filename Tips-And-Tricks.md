@@ -2,7 +2,8 @@
 
 If you need to open an issue, or just want to see the output of `:ProjectConfig` (or similar commands) clearly, I have a redirection command you can use.
 
-**It's not mine, really. I saw it somewhere (probably StackOverflow), and I use it daily ever since.**
+> [!NOTE]
+> **It's not mine, really. I saw it somewhere (probably StackOverflow), and I use it daily ever since.**
 
 To use it just paste this in your Neovim config:
 
